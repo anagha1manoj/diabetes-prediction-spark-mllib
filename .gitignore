@@ -1,0 +1,24 @@
+# Compiled class files and build artifacts
+target/
+project/target/
+project/project/
+*.class
+*.jar
+*.log
+
+# Spark / Hadoop runtime artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.bsp/
+.metals/
+.bloop/
+
+# OS files
+.DS_Store
+Thumbs.db
